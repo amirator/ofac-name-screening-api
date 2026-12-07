@@ -1,6 +1,6 @@
 # OFAC Name-Screening API
 
-**Author:** Amir Khan · **Type:** HTTP service + measured matcher, on public data · **Status:** complete local repository; not deployed
+**Author:** Amir Khan · **Type:** HTTP service + measured matcher, on public data · **Status:** complete public repository, CI passing; not deployed
 
 A FastAPI service that screens a vendor or person name against the US Treasury OFAC Specially Designated Nationals (SDN) list and answers **clear**, **review** or **block**, with the matched SDN entry, the score and the rule that fired.
 
@@ -145,7 +145,7 @@ make screenshots  # needs Chrome or Chromium
 make data         # re-download OFAC + name sets; the numbers will change with the list
 ```
 
-CI (`.github/workflows/ci.yml`) runs the tests on Ubuntu and Windows with Python 3.12 and 3.13, and has a job that builds and smoke-tests the Docker image. CI has not run yet because the repository has not been pushed.
+CI (`.github/workflows/ci.yml`) runs the tests on Ubuntu and Windows with Python 3.12 and 3.13, and has a job that builds and smoke-tests the Docker image. CI has run on GitHub Actions: the first run failed (an invalid Docker container name in the workflow, and a double `AuditLog.close()` that Python 3.12's `QueueListener.stop()` rejects), both were fixed, and [run 47757942801](https://github.com/amirator/ofac-name-screening-api/actions/runs/47757942801) passed all five jobs (46 tests on Ubuntu and Windows with Python 3.12 and 3.13, and the Docker smoke test).
 
 ## Docker
 
@@ -174,7 +174,7 @@ docker run -p 8000:8000 -e SCREEN_API_KEYS=change-me ofac-screening
 - A "clear" does not mean a person or company is not sanctioned.
 - The damaged names are scripted edits of real names, not real-world misspellings.
 - The latency figures come from one shared machine, not a production benchmark.
-- It has not been deployed, and the Docker image has not been built (see above).
+- It has not been deployed. The Docker image was built and smoke-tested only inside the CI job on a GitHub-hosted runner; it was never built on the machine this was developed on, and it is not published to any registry.
 
 ## Layout
 

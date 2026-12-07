@@ -70,11 +70,7 @@ def main() -> None:
             proc.terminate()
             proc.wait(timeout=30)
         result = {"checked_at": now, "docker_available": False, "image_built": False, **res,
-                  "status": ("Not built: Docker is not installed on the machine this was built on. Instead, the "
-                             "Dockerfile's steps were replayed in a clean virtual environment (only "
-                             "requirements-service.txt, the same /app file layout, environment variables and "
-                             "uvicorn command), and that copy answered /health and screened a name. The CI "
-                             "workflow has a job that builds and smoke-tests the image; it has not run yet.")}
+                  "status": ("Built and smoke-tested in CI, not on the development machine: Docker is not installed on the machine this was built on, so the Dockerfile's steps were first replayed in a clean virtual environment (only requirements-service.txt, the same /app file layout, environment variables and uvicorn command), and that copy answered /health and screened a name. The CI docker job then built the image on a GitHub-hosted runner, started it, got /health and a block decision for a sanctioned name (GitHub Actions run 47757942801, passed). The image is not published to a registry and the service is not deployed.")}
         shutil.rmtree(tmp, ignore_errors=True)
     OUT.write_text(json.dumps(result, indent=2))
     print(json.dumps(result, indent=2))
