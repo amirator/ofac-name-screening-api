@@ -1,0 +1,9 @@
+{
+  "note": "Excerpt (sdn_b) of the OFAC files downloaded 2026-12-07T05:02:43+00:00 UTC",
+  "downloaded_at_utc": "2026-12-07T05:02:43+00:00",
+  "files": {
+    "sdn.csv": {
+      "ofac_folder_date": "2026-12-01"
+    }
+  }
+}

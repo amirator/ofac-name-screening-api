@@ -1,0 +1,54 @@
+{
+  "downloaded_at_utc": "2026-12-07T05:02:43+00:00",
+  "downloaded_at_riyadh": "2026-12-07T08:02:43+03:00",
+  "files": {
+    "sdn.csv": {
+      "url": "https://www.treasury.gov/ofac/downloads/sdn.csv",
+      "final_url_path": "/Published/2b7e3c4c-197a-4c2f-a916-dc36fb115b83/2026-12-01/4ce2e4c5-cb5c-4864-961e-5982375de1d6/SDN.CSV",
+      "ofac_folder_date": "2026-12-01",
+      "bytes": 5855533,
+      "sha256": "f97466c0c602c0924a403d139887fd76aa636c352ad9863f45e5823e47ad8a08",
+      "licence": "US Treasury OFAC publication (US government work)"
+    },
+    "alt.csv": {
+      "url": "https://www.treasury.gov/ofac/downloads/alt.csv",
+      "final_url_path": "/Published/2b7e3c4c-197a-4c2f-a916-dc36fb115b83/2026-12-01/4ce2e4c5-cb5c-4864-961e-5982375de1d6/ALT.CSV",
+      "ofac_folder_date": "2026-12-01",
+      "bytes": 1066862,
+      "sha256": "006a629ea4195a80e11a883745129fba643a85f9994a37da1ca09092cbeb9cee",
+      "licence": "US Treasury OFAC publication (US government work)"
+    },
+    "add.csv": {
+      "url": "https://www.treasury.gov/ofac/downloads/add.csv",
+      "final_url_path": "/Published/2b7e3c4c-197a-4c2f-a916-dc36fb115b83/2026-12-01/4ce2e4c5-cb5c-4864-961e-5982375de1d6/ADD.CSV",
+      "ofac_folder_date": "2026-12-01",
+      "bytes": 1701937,
+      "sha256": "57ea3ad5e87e8c2111dad4738244b420925ad6d41aee33675fd05b031357d5e5",
+      "licence": "US Treasury OFAC publication (US government work)"
+    },
+    "fulton_vendor_names.json": {
+      "url": "https://data.fultoncountyga.gov/resource/mxhc-krcg.json?$select=vendor_legal_name,count(*)&$group=vendor_legal_name&$limit=100000",
+      "final_url_path": "/resource/mxhc-krcg.json",
+      "ofac_folder_date": null,
+      "bytes": 377701,
+      "sha256": "b6fdc16931e2128e6b06549b10688227ea275f173e7c6c754b3928849f914171",
+      "licence": "Fulton County GA open data, CC BY 4.0"
+    },
+    "legislators-current.csv": {
+      "url": "https://unitedstates.github.io/congress-legislators/legislators-current.csv",
+      "final_url_path": "/congress-legislators/legislators-current.csv",
+      "ofac_folder_date": null,
+      "bytes": 182601,
+      "sha256": "d13494e56009c5a1b2b28219ff9cf90cbd0cb8b289b2e55288a51bfa4e051b2b",
+      "licence": "unitedstates/congress-legislators, CC0 1.0"
+    },
+    "legislators-historical.csv": {
+      "url": "https://unitedstates.github.io/congress-legislators/legislators-historical.csv",
+      "final_url_path": "/congress-legislators/legislators-historical.csv",
+      "ofac_folder_date": null,
+      "bytes": 1539474,
+      "sha256": "c7efa54099b1b5909d7e75d9c0f0cfc011503f33af95b030c3d7cd3c54ed723f",
+      "licence": "unitedstates/congress-legislators, CC0 1.0"
+    }
+  }
+}

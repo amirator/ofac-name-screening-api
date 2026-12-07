@@ -1,0 +1,10 @@
+.venv
+.git
+logs
+tests
+docs
+loadtest
+reports/*.gz
+reports/loadtest
+**/__pycache__
+data/fixtures

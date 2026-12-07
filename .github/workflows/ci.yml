@@ -1,0 +1,33 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+        env:
+          PYTHONPATH: src
+
+  docker:
+    # Builds the image and smoke-tests it. Not yet run: there was no Docker on the build machine.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t ofac-screening .
+      - run: docker run -d --name s -p 8000:8000 -e SCREEN_API_KEYS=ci-key ofac-screening
+      - run: |
+          for i in $(seq 1 30); do curl -sf localhost:8000/health && break; sleep 1; done
+          curl -sf -X POST localhost:8000/screen -H 'X-API-Key: ci-key' -H 'Content-Type: application/json' \
+            -d '{"name":"Banco Nacional de Cuba"}' | grep -q '"decision":"block"'
+      - if: always()
+        run: docker logs s

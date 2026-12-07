@@ -1,0 +1,211 @@
+{
+  "train": {
+    "positives": {
+      "all": {
+        "n": 36059,
+        "recall_review_or_block": 0.9928,
+        "recall_block": 0.8522,
+        "recall_exact_baseline": 0.4266,
+        "flagged_any_entity": 0.9944
+      },
+      "alias": {
+        "n": 4292,
+        "recall_review_or_block": 0.9993,
+        "recall_block": 0.9993,
+        "recall_exact_baseline": 1.0,
+        "flagged_any_entity": 1.0
+      },
+      "diacritic": {
+        "n": 8810,
+        "recall_review_or_block": 1.0,
+        "recall_block": 1.0,
+        "recall_exact_baseline": 1.0,
+        "flagged_any_entity": 1.0
+      },
+      "drop_token": {
+        "n": 5594,
+        "recall_review_or_block": 0.9789,
+        "recall_block": 0.1725,
+        "recall_exact_baseline": 0.0225,
+        "flagged_any_entity": 0.9886
+      },
+      "typo": {
+        "n": 8653,
+        "recall_review_or_block": 0.9839,
+        "recall_block": 0.9196,
+        "recall_exact_baseline": 0.095,
+        "flagged_any_entity": 0.9842
+      },
+      "word_order": {
+        "n": 8710,
+        "recall_review_or_block": 1.0,
+        "recall_block": 0.9997,
+        "recall_exact_baseline": 0.1529,
+        "flagged_any_entity": 1.0
+      }
+    },
+    "negatives": {
+      "all": {
+        "n": 9300,
+        "false_review_rate": 0.0087,
+        "false_block_rate": 0.001,
+        "false_alert_rate": 0.0097,
+        "exact_baseline_alert_rate": 0.0003
+      },
+      "congress": {
+        "n": 6316,
+        "false_review_rate": 0.003,
+        "false_block_rate": 0.0003,
+        "false_alert_rate": 0.0033,
+        "exact_baseline_alert_rate": 0.0002
+      },
+      "fulton_vendors": {
+        "n": 2984,
+        "false_review_rate": 0.0208,
+        "false_block_rate": 0.0023,
+        "false_alert_rate": 0.0231,
+        "exact_baseline_alert_rate": 0.0007
+      }
+    }
+  },
+  "test": {
+    "positives": {
+      "all": {
+        "n": 36040,
+        "recall_review_or_block": 0.9931,
+        "recall_block": 0.8515,
+        "recall_exact_baseline": 0.4277,
+        "flagged_any_entity": 0.9948
+      },
+      "alias": {
+        "n": 4354,
+        "recall_review_or_block": 0.9998,
+        "recall_block": 0.9998,
+        "recall_exact_baseline": 1.0,
+        "flagged_any_entity": 1.0
+      },
+      "diacritic": {
+        "n": 8785,
+        "recall_review_or_block": 1.0,
+        "recall_block": 1.0,
+        "recall_exact_baseline": 1.0,
+        "flagged_any_entity": 1.0
+      },
+      "drop_token": {
+        "n": 5623,
+        "recall_review_or_block": 0.9799,
+        "recall_block": 0.1673,
+        "recall_exact_baseline": 0.0208,
+        "flagged_any_entity": 0.9902
+      },
+      "typo": {
+        "n": 8594,
+        "recall_review_or_block": 0.9846,
+        "recall_block": 0.9226,
+        "recall_exact_baseline": 0.0938,
+        "flagged_any_entity": 0.9849
+      },
+      "word_order": {
+        "n": 8684,
+        "recall_review_or_block": 0.9999,
+        "recall_block": 0.9997,
+        "recall_exact_baseline": 0.1558,
+        "flagged_any_entity": 0.9999
+      }
+    },
+    "negatives": {
+      "all": {
+        "n": 9331,
+        "false_review_rate": 0.0086,
+        "false_block_rate": 0.0003,
+        "false_alert_rate": 0.0089,
+        "exact_baseline_alert_rate": 0.0
+      },
+      "congress": {
+        "n": 6246,
+        "false_review_rate": 0.0027,
+        "false_block_rate": 0.0002,
+        "false_alert_rate": 0.0029,
+        "exact_baseline_alert_rate": 0.0
+      },
+      "fulton_vendors": {
+        "n": 3085,
+        "false_review_rate": 0.0204,
+        "false_block_rate": 0.0006,
+        "false_alert_rate": 0.0211,
+        "exact_baseline_alert_rate": 0.0
+      }
+    }
+  },
+  "alias_without_alt_csv": {
+    "n_test": 4354,
+    "recall_review_or_block_full_list": 0.9998,
+    "recall_review_or_block_primary_names_only": 0.4506
+  },
+  "rules_on_caught_test_positives": {
+    "exact": 22745,
+    "token_sort": 8549,
+    "token_subset": 4499
+  },
+  "ablation_phonetic_on": {
+    "thresholds": {
+      "review": 84.0,
+      "block": 91.0
+    },
+    "test_recall_review_or_block": 0.9931,
+    "test_recall_block": 0.8515,
+    "test_false_alert_rate": 0.0088,
+    "test_false_block_rate": 0.0003
+  },
+  "index_vs_brute_force": {
+    "sample_positives": 1500,
+    "sample_negatives": 1500,
+    "recall_index": 0.9953,
+    "recall_brute_force": 0.9953,
+    "false_alert_index": 0.008,
+    "false_alert_brute_force": 0.008,
+    "decision_agreement": 1.0
+  },
+  "matcher_latency_single_thread": {
+    "index_ms": {
+      "p50": 0.401,
+      "p95": 0.487,
+      "p99": 0.619,
+      "mean": 0.41
+    },
+    "brute_force_ms": {
+      "p50": 28.543,
+      "p95": 31.498,
+      "p99": 33.899,
+      "mean": 28.597
+    },
+    "queries": 500
+  },
+  "workload": {
+    "fulton_vendor_names_total": 6069,
+    "expected_reviews_if_all_fulton_vendors_screened": 124,
+    "expected_blocks_if_all_fulton_vendors_screened": 4
+  },
+  "thresholds": {
+    "review": 83.5,
+    "block": 91.0,
+    "alert_budget": 0.01,
+    "max_false_block_rate": 0.001,
+    "chosen_on": "train half (entity- and name-hash split)"
+  },
+  "list_version": {
+    "list": "OFAC SDN (sdn.csv + alt.csv + add.csv)",
+    "list_id": "3970500aa9b6",
+    "file_sha256": {
+      "sdn.csv": "f97466c0c602c0924a403d139887fd76aa636c352ad9863f45e5823e47ad8a08",
+      "alt.csv": "006a629ea4195a80e11a883745129fba643a85f9994a37da1ca09092cbeb9cee",
+      "add.csv": "57ea3ad5e87e8c2111dad4738244b420925ad6d41aee33675fd05b031357d5e5"
+    },
+    "ofac_folder_date": "2026-12-01",
+    "downloaded_at_utc": "2026-12-07T05:02:43+00:00",
+    "entities": 19630,
+    "names": 39888
+  },
+  "seed": 20261207,
+  "runtime_seconds": 70.5
+}

@@ -1,0 +1,26 @@
+source,query,top_score,top_rule,top_name
+congress,Andrew Johnson,96.3,token_sort,"ANDRE, Johnson"
+fulton_vendors,"Farratech, Inc.",94.12,token_sort,FARATECH
+fulton_vendors,"Group 9, LLC",93.33,token_sort,LLC GROUP 99
+fulton_vendors,"LEO Technologies, LLC",90.91,token_sort,ALEL TECHNOLOGIES LLC
+fulton_vendors,Universal Parking and Transportation,90.41,token_sort,UNIVERSAL SHIPPING AND TRANSPORTATION LIMITED
+fulton_vendors,"Global Trading, Inc.",90.0,token_subset,FINESSE GLOBAL TRADING LIMITED
+fulton_vendors,SALMA AHMED,90.0,token_subset,"AHMED, Ahmed"
+congress,William Bauchop Wilson,90.0,token_subset,"WILSON, William"
+congress,Joseph Gardner Wilson,90.0,token_subset,"JOSEPH, Wilson"
+congress,William Edward Wilson,90.0,token_subset,"WILSON, William"
+congress,Joseph Franklin Wilson,90.0,token_subset,"JOSEPH, Wilson"
+congress,John Taylor,90.0,token_subset,"TAYLOR, Mark John"
+fulton_vendors,IRON MOUNTAIN,90.0,token_subset,IRON MOUNTAIN ENTERPRISES LIMITED
+fulton_vendors,"SMART SCALE SOLUTIONS, INC",90.0,token_subset,SMART SOLUTIONS LTD
+fulton_vendors,"Smart Solutions Group, Inc.",90.0,token_subset,SMART SOLUTIONS LTD
+fulton_vendors,"Integrated Management Solutions, Inc.",90.0,token_subset,LIMITED LIABILITY COMPANY INTEGRATED SOLUTIONS
+fulton_vendors,"Research And Development, LLC",90.0,token_subset,JOINT STOCK COMPANY RESEARCH AND DEVELOPMENT ENTERPRISE ALMAZ
+fulton_vendors,Omni Management LLC,89.66,token_sort,NAI MANAGEMENT GMBH
+fulton_vendors,Cole Technology Inc.,89.66,token_sort,ELE TECHNOLOGY CO LTD
+congress,Joseph Winston,88.89,token_sort,"JOSEPH, Wilson"
+congress,Benjamin Bourne,88.89,token_sort,"BOR, Benjamin"
+fulton_vendors,"Euna Solutions, Inc",88.89,token_sort,NAL SOLUTIONS COMPANY LIMITED
+fulton_vendors,Blinq Technologies Pty Ltd,88.24,token_sort,JSC IQB TECHNOLOGIES
+fulton_vendors,Daco Limited Partnership,88.24,token_sort,CODE A PARTNERSHIP
+fulton_vendors,"Taylor Enterprises, Inc",88.24,token_sort,LORA ENTERPRISES LIMITED

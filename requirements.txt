@@ -1,0 +1,5 @@
+# Service + evaluation + charts
+-r requirements-service.txt
+httpx==0.29.0
+pandas==3.1.2
+matplotlib==3.11.2

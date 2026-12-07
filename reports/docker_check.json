@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-07T08:30+03:00",
+  "docker_available": false,
+  "image_built": false,
+  "health": {
+    "status": "ok",
+    "version": "0.1.0",
+    "list_id": "3970500aa9b6"
+  },
+  "screen_status": 200,
+  "screen_decision": "block",
+  "screen_top_ent_num": 306,
+  "status": "Not built: Docker is not installed on the machine this was built on. Instead, the Dockerfile's steps were replayed in a clean virtual environment (only requirements-service.txt, the same /app file layout, environment variables and uvicorn command), and that copy answered /health and screened a name. The CI workflow has a job that builds and smoke-tests the image; it has not run yet."
+}

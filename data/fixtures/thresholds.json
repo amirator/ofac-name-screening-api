@@ -1,0 +1,7 @@
+{
+  "review": 83.5,
+  "block": 91.0,
+  "alert_budget": 0.01,
+  "max_false_block_rate": 0.001,
+  "chosen_on": "train half (entity- and name-hash split)"
+}

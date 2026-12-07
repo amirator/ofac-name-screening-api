@@ -1,0 +1,7 @@
+# Tests, contract fuzzing and load test
+-r requirements.txt
+pytest==9.2.0
+schemathesis==4.35.0
+hypothesis==6.170.32
+locust==2.48.0
+playwright==1.63.0  # only for scripts/screenshots.py (uses an installed Chrome)

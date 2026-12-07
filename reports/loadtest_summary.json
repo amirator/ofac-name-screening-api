@@ -1,0 +1,98 @@
+{
+  "light": {
+    "label": "light",
+    "settings": {
+      "uvicorn_workers": 4,
+      "locust_users": 4,
+      "seconds": 45,
+      "locust_processes": 2,
+      "task_mix": "9 single /screen : 1 batch of 50"
+    },
+    "hardware": {
+      "cpu_model": "Intel(R) Xeon(R) Processor",
+      "logical_cpus": 8,
+      "ram_gb": 15.6,
+      "os": "Linux-6.12.113+-x86_64-with-glibc2.41",
+      "python": "3.13.5",
+      "note": "Shared cloud VM; other processes were running. Server and Locust ran on the same machine."
+    },
+    "results": {
+      "/screen": {
+        "requests": 32648,
+        "failures": 0,
+        "rps": 725.3,
+        "p50_ms": 2.0,
+        "p95_ms": 3.0,
+        "p99_ms": 5.0,
+        "max_ms": 177.5282199960202
+      },
+      "/screen/batch (50)": {
+        "requests": 3513,
+        "failures": 0,
+        "rps": 78.0,
+        "p50_ms": 29.0,
+        "p95_ms": 34.0,
+        "p99_ms": 51.0,
+        "max_ms": 122.04699899302796
+      },
+      "Aggregated": {
+        "requests": 36161,
+        "failures": 0,
+        "rps": 803.3,
+        "p50_ms": 2.0,
+        "p95_ms": 29.0,
+        "p99_ms": 32.0,
+        "max_ms": 177.5282199960202
+      }
+    },
+    "note": "Locust reports percentiles rounded to its histogram buckets."
+  },
+  "saturation": {
+    "label": "saturation",
+    "settings": {
+      "uvicorn_workers": 4,
+      "locust_users": 32,
+      "seconds": 60,
+      "locust_processes": 2,
+      "task_mix": "9 single /screen : 1 batch of 50"
+    },
+    "hardware": {
+      "cpu_model": "Intel(R) Xeon(R) Processor",
+      "logical_cpus": 8,
+      "ram_gb": 15.6,
+      "os": "Linux-6.12.113+-x86_64-with-glibc2.41",
+      "python": "3.13.5",
+      "note": "Shared cloud VM; other processes were running. Server and Locust ran on the same machine."
+    },
+    "results": {
+      "/screen": {
+        "requests": 42345,
+        "failures": 0,
+        "rps": 705.5,
+        "p50_ms": 20.0,
+        "p95_ms": 54.0,
+        "p99_ms": 73.0,
+        "max_ms": 198.5720630036667
+      },
+      "/screen/batch (50)": {
+        "requests": 4715,
+        "failures": 0,
+        "rps": 78.6,
+        "p50_ms": 210.0,
+        "p95_ms": 360.0,
+        "p99_ms": 440.0,
+        "max_ms": 577.137076004874
+      },
+      "Aggregated": {
+        "requests": 47060,
+        "failures": 0,
+        "rps": 784.1,
+        "p50_ms": 22.0,
+        "p95_ms": 210.0,
+        "p99_ms": 320.0,
+        "max_ms": 577.137076004874
+      }
+    },
+    "note": "Locust reports percentiles rounded to its histogram buckets."
+  }
+}
