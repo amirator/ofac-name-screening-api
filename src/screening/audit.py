@@ -23,12 +23,17 @@ class AuditLog:
         fh.setFormatter(logging.Formatter("%(message)s"))
         self._listener = logging.handlers.QueueListener(self._q, fh)
         self._listener.start()
+        self._closed = False
 
     def write(self, record: dict) -> None:
         record = {"ts_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="milliseconds"), **record}
         self._logger.info(json.dumps(record, ensure_ascii=False, separators=(",", ":")))
 
     def close(self) -> None:
+        """Flush and stop the writer. Safe to call twice: QueueListener.stop() raises on Python 3.12 if repeated."""
+        if self._closed:
+            return
+        self._closed = True
         self._listener.stop()
         for h in self._listener.handlers:
             h.close()
